@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "url": "./post-2026-12-01_13-06-06.html",
+      "title": "Daily Update 2026-12-01_13-06-06",
+      "date": "Tuesday, 01 December 2026 13:06:06 UTC"
+    },
+    {
       "url": "./post-2026-11-30_05-11-34.html",
       "title": "Daily Update 2026-11-30_05-11-34",
       "date": "Monday, 30 November 2026 05:11:34 UTC"
@@ -244,11 +249,6 @@
       "url": "./post-2026-10-13_04-35-50.html",
       "title": "Daily Update 2026-10-13_04-35-50",
       "date": "Tuesday, 13 October 2026 04:35:50 UTC"
-    },
-    {
-      "url": "./post-2026-10-12_03-20-57.html",
-      "title": "Daily Update 2026-10-12_03-20-57",
-      "date": "Monday, 12 October 2026 03:20:57 UTC"
     }
   ]
 }
